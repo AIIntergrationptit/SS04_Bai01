@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.ss04.bai01.CloudProfileTest" tests="1" skipped="0" failures="0" errors="0" timestamp="2026-08-18T13:03:38.924Z" hostname="PHONGDU" time="4.779">
+  <properties/>
+  <testcase name="testCloudProfileConfig()" classname="com.ss04.bai01.CloudProfileTest" time="1.169"/>
+  <system-out><![CDATA[20:03:39.151 [Test worker] INFO org.springframework.test.context.support.AnnotationConfigContextLoaderUtils -- Could not detect default configuration classes for test class [com.ss04.bai01.CloudProfileTest]: CloudProfileTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+20:03:39.296 [Test worker] INFO org.springframework.boot.test.context.SpringBootTestContextBootstrapper -- Found @SpringBootConfiguration com.ss04.bai01.Ss04Bai01Application for test class com.ss04.bai01.CloudProfileTest
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::                (v3.3.5)
+
+2026-08-18T20:03:39.895+07:00  INFO 18948 --- [ai-logistics-incident-reporter] [    Test worker] com.ss04.bai01.CloudProfileTest          : Starting CloudProfileTest using Java 17.0.19 with PID 18948 (started by Admin in C:\Users\Admin\Desktop\Coding_Project\AI Intergation\SS04\SS04_Bai01)
+2026-08-18T20:03:39.897+07:00  INFO 18948 --- [ai-logistics-incident-reporter] [    Test worker] com.ss04.bai01.CloudProfileTest          : The following 1 profile is active: "cloud"
+2026-08-18T20:03:42.464+07:00  INFO 18948 --- [ai-logistics-incident-reporter] [    Test worker] o.s.b.t.m.w.SpringBootMockServletContext : Initializing Spring TestDispatcherServlet ''
+2026-08-18T20:03:42.465+07:00  INFO 18948 --- [ai-logistics-incident-reporter] [    Test worker] o.s.t.web.servlet.TestDispatcherServlet  : Initializing Servlet ''
+2026-08-18T20:03:42.466+07:00  INFO 18948 --- [ai-logistics-incident-reporter] [    Test worker] o.s.t.web.servlet.TestDispatcherServlet  : Completed initialization in 0 ms
+2026-08-18T20:03:42.514+07:00  INFO 18948 --- [ai-logistics-incident-reporter] [    Test worker] com.ss04.bai01.CloudProfileTest          : Started CloudProfileTest in 2.988 seconds (process running for 4.464)
+]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

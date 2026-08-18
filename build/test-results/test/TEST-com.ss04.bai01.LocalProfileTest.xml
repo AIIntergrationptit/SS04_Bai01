@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.ss04.bai01.LocalProfileTest" tests="1" skipped="0" failures="0" errors="0" timestamp="2026-08-18T13:03:43.706Z" hostname="PHONGDU" time="0.488">
+  <properties/>
+  <testcase name="testLocalProfileConfig()" classname="com.ss04.bai01.LocalProfileTest" time="0.009"/>
+  <system-out><![CDATA[2026-08-18T20:03:43.710+07:00  INFO 18948 --- [ai-logistics-incident-reporter] [    Test worker] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [com.ss04.bai01.LocalProfileTest]: LocalProfileTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-08-18T20:03:43.718+07:00  INFO 18948 --- [ai-logistics-incident-reporter] [    Test worker] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration com.ss04.bai01.Ss04Bai01Application for test class com.ss04.bai01.LocalProfileTest
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::                (v3.3.5)
+
+2026-08-18T20:03:43.749+07:00  INFO 18948 --- [ai-logistics-incident-reporter] [    Test worker] com.ss04.bai01.LocalProfileTest          : Starting LocalProfileTest using Java 17.0.19 with PID 18948 (started by Admin in C:\Users\Admin\Desktop\Coding_Project\AI Intergation\SS04\SS04_Bai01)
+2026-08-18T20:03:43.750+07:00  INFO 18948 --- [ai-logistics-incident-reporter] [    Test worker] com.ss04.bai01.LocalProfileTest          : The following 1 profile is active: "local"
+2026-08-18T20:03:44.175+07:00  INFO 18948 --- [ai-logistics-incident-reporter] [    Test worker] o.s.b.t.m.w.SpringBootMockServletContext : Initializing Spring TestDispatcherServlet ''
+2026-08-18T20:03:44.175+07:00  INFO 18948 --- [ai-logistics-incident-reporter] [    Test worker] o.s.t.web.servlet.TestDispatcherServlet  : Initializing Servlet ''
+2026-08-18T20:03:44.176+07:00  INFO 18948 --- [ai-logistics-incident-reporter] [    Test worker] o.s.t.web.servlet.TestDispatcherServlet  : Completed initialization in 1 ms
+2026-08-18T20:03:44.184+07:00  INFO 18948 --- [ai-logistics-incident-reporter] [    Test worker] com.ss04.bai01.LocalProfileTest          : Started LocalProfileTest in 0.46 seconds (process running for 6.135)
+]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>
